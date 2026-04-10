@@ -1,0 +1,4 @@
+CRIS_BPP_Layout_Claro|Template Azul claro de 300px
+CRIS_BPP_Layout_Oscuro|Template de Fondo negro
+CRIS_BPP_Layout_Gris|Tempalte Gris Simple 300px
+CRIS_BPP_Layout_Gris_600|Template Gris Doble ancho 600px
